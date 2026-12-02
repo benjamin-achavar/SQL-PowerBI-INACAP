@@ -4,6 +4,7 @@
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Power Query](https://img.shields.io/badge/ETL-Power%20Query-217346?style=for-the-badge)](#arquitectura-del-proyecto)
 [![Star Schema](https://img.shields.io/badge/Modelo-Esquema%20Estrella-4B8BBE?style=for-the-badge)](#modelo-dimensional-esquema-estrella)
+[![Release v1.0.0](https://img.shields.io/badge/Informe%20PDF-Release%20v1.0.0-success?style=for-the-badge&logo=github)](https://github.com/benjamin-achavar/SQL-PowerBI-INACAP/releases/tag/v1.0.0)
 [![License: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 **Proyecto Académico INACAP — Arquitectura y Almacenamiento de Datos**  
@@ -97,11 +98,9 @@ erDiagram
 <img width="920" height="681" alt="Arquitectura AquaSafe Data Warehouse" src="https://github.com/user-attachments/assets/78e75ae6-6b91-449e-866b-3f69380a46f2" />
 
 ### 1. Base de Datos en SQL Server
-- Creación de tablas con claves primarias, claves foráneas e integridad referencial.
+- Creación de 10 tablas (7 dimensiones + 3 hechos) con claves primarias, claves foráneas e integridad referencial.
 - Carga de datos mediante el script [`database/DB_Scripts.sql`](./database/DB_Scripts.sql).
 - Consultas analíticas listas para validar KPIs en [`database/queries_kpi.sql`](./database/queries_kpi.sql).
-
-<img width="250" height="306" alt="Esquema relacional SQL Server" src="https://github.com/user-attachments/assets/65577177-6f3d-4b18-9ee7-43c00e7b2095" />
 
 ### 2. ETL con Power Query (Power BI)
 - Conexión directa desde Power BI Desktop hacia la instancia local de SQL Server.
